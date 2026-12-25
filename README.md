@@ -56,7 +56,7 @@ pip install .
 ## Arduino Setup
 
 1. Connect your I2C LCD to your Arduino.
-2. Open the Arduino sketch included in this repository.
+2. Open the Arduino sketch included in this repository (`firmware.ino`).
 3. Upload the sketch to your Arduino.
 4. Connect your Arduino to your computer.
 
