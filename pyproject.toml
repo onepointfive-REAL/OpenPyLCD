@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openpylcd"
+version = "1.0.0"
+description = "Python library for controlling Arduino-powered LCD displays"
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+
+dependencies = [
+    "pyserial>=3.5"
+]
+
+[tool.setuptools.packages.find]
+include = ["openpylcd*"]
